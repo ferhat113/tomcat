@@ -16,10 +16,17 @@ Host Manager: http://localhost:8080/host-manager/html
 # Pre-configured Users
 The image comes with these users already configured:
 
-Username    	Password	    Roles	Access
-sabir         sabir         manager-gui, manager-script, manager-jmx, manager-status	Full manager access
-bouhdache	    bouhdache    	manager-gui	Web interface only
-izimar	      izimar      	manager-script	Script access only
+username: sabir 
+password: sabir 
+access: manager-script, manager-jmx, manager-status Full manager access
+
+username: bouhdache 
+password: bouhdache 
+access: manager-gui Web interface only
+
+username: izimar 
+password: izimar 
+access: manager-script Script access only Security Configuration
 
 #You can create new users based on the created ones
 
@@ -29,6 +36,3 @@ The last version is 11.0.13. if there are any new version, just modify:
 TOMCAT_MAJOR_VERSION=11
 TOMCAT_VERSION=11.0.13
 
-
-Customizing Users
-To add your own users, you have several options:
