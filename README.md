@@ -31,8 +31,9 @@ access: manager-script Script access only Security Configuration
 #You can create new users based on the created ones
 
 # Version
-The last version is 11.0.13. if there are any new version, just modify:
+The last version is 11.0.13. if there are any new versions, just modify:
 
 TOMCAT_MAJOR_VERSION=11
+
 TOMCAT_VERSION=11.0.13
 
